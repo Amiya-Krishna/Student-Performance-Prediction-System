@@ -365,3 +365,18 @@ Placeholder markdown:
 ## License
 
 Use the license appropriate for your portfolio or organization before publishing.
+
+👨‍💻 Author
+Amiya Krishna Chaurasiya
+
+GitHub: https://github.com/Amiya-Krishna
+
+LinkedIn: www.linkedin.com/in/amiya-krishna
+
+⭐ Support
+If you found this project useful:
+
+⭐ Star the repository
+🍴 Fork it
+🤝 Contribute
+=======
