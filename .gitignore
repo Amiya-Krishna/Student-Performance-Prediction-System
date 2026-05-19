@@ -1,0 +1,45 @@
+# Virtual environment
+.venv/
+env/
+venv/
+node_modules/
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+
+# Data and model artifacts
+data/sample/
+predictions/
+models/
+serving/
+
+# IDE and system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Environment and secrets
+.env
+*.env
+
+# Docker
+*.pid
+*.tar
+*.bak
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
